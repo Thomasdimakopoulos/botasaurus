@@ -1,8 +1,6 @@
 from botasaurus.browser import browser, Driver
 from src.botasaurus_humancursor import WebCursor
 
-import utils.transport
-import utils.session
 @browser()
 def test(driver: Driver, data):
     driver.get("https://nopecha.com/demo/cloudflare")

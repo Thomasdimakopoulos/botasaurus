@@ -11,8 +11,6 @@ elif is_worker:
 
 from .executor import executor
 
-import utils.transport
-import utils.session
 def run_backend():
     executor.load()
     executor.start()
