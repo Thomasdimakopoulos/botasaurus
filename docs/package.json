@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "dev": "node initiate && docusaurus start",
-    "build": "node initiate && docusaurus build",
+    "dev": "node initiate && node initiate && docusaurus start",
+    "build": "node initiate && node initiate && docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
